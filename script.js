@@ -1,3 +1,4 @@
 function completeMission() {
-    alert("Mission Complete! Great work!");
+    document.querySelector(".mission-card").style.backgroundColor = "#1B7A45";
+    document.querySelector(".mission-card h2").textContent = "Mission Complete!";
 }
